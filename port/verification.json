@@ -1,0 +1,50 @@
+[
+  {
+    "scenario": "square",
+    "max_sample_difference": 3.0517578125e-05,
+    "rms_difference": 1.557343637328579e-07,
+    "led_byte_mismatches": 0
+  },
+  {
+    "scenario": "saw",
+    "max_sample_difference": 0.0,
+    "rms_difference": 0.0,
+    "led_byte_mismatches": 0
+  },
+  {
+    "scenario": "stacked-detune",
+    "max_sample_difference": 0.0,
+    "rms_difference": 0.0,
+    "led_byte_mismatches": 0
+  },
+  {
+    "scenario": "lowpass-envelope",
+    "max_sample_difference": 3.0517578125e-05,
+    "rms_difference": 3.114687274657158e-07,
+    "led_byte_mismatches": 0
+  },
+  {
+    "scenario": "highpass",
+    "max_sample_difference": 0.0,
+    "rms_difference": 0.0,
+    "led_byte_mismatches": 0
+  },
+  {
+    "scenario": "bandpass",
+    "max_sample_difference": 0.0,
+    "rms_difference": 0.0,
+    "led_byte_mismatches": 0
+  },
+  {
+    "scenario": "noise-xor",
+    "max_sample_difference": 0.0,
+    "rms_difference": 0.0,
+    "led_byte_mismatches": 0
+  },
+  {
+    "scenario": "delay-modulation",
+    "max_sample_difference": 0.0,
+    "rms_difference": 0.0,
+    "led_byte_mismatches": 0
+  }
+]

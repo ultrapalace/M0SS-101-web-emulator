@@ -1,0 +1,475 @@
+{
+  "41": {
+    "name": "adsr-bias",
+    "init": 5.0,
+    "min": 1.0,
+    "max": 9.0,
+    "step": 1.0,
+    "meta": {
+      "asb": "16",
+      "midi": "41"
+    }
+  },
+  "1": {
+    "name": "attack",
+    "init": 0.001,
+    "min": 0.001,
+    "max": 1.0,
+    "step": 0.0001,
+    "meta": {
+      "midi": "1",
+      "mod": "16"
+    }
+  },
+  "2": {
+    "name": "cutoff",
+    "init": 1.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.0001,
+    "meta": {
+      "midi": "2",
+      "mod": "14"
+    }
+  },
+  "37": {
+    "name": "d_fb",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.001,
+    "meta": {
+      "alt": "21",
+      "midi": "37"
+    }
+  },
+  "36": {
+    "name": "d_time",
+    "init": 1024.0,
+    "min": 1024.0,
+    "max": 8192.0,
+    "step": 0.001,
+    "meta": {
+      "alt": "19",
+      "midi": "36"
+    }
+  },
+  "38": {
+    "name": "d_wet",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 0.5,
+    "step": 0.001,
+    "meta": {
+      "alt": "25",
+      "midi": "38"
+    }
+  },
+  "29": {
+    "name": "decay",
+    "init": 0.001,
+    "min": 0.001,
+    "max": 1.0,
+    "step": 0.0001,
+    "meta": {
+      "midi": "29",
+      "mod": "19"
+    }
+  },
+  "8": {
+    "name": "detune",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.0001,
+    "meta": {
+      "alt": "2",
+      "midi": "8"
+    }
+  },
+  "27": {
+    "name": "env-to-osc",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.001,
+    "meta": {
+      "midi": "27",
+      "mod": "20"
+    }
+  },
+  "28": {
+    "name": "env-to-pwm",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.001,
+    "meta": {
+      "midi": "28",
+      "mod": "24"
+    }
+  },
+  "25": {
+    "name": "env-to-vca",
+    "init": 1.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.001,
+    "meta": {
+      "midi": "25",
+      "mod": "15"
+    }
+  },
+  "26": {
+    "name": "env-to-vcf",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.001,
+    "meta": {
+      "midi": "26",
+      "mod": "18"
+    }
+  },
+  "20": {
+    "name": "env-vca-inv",
+    "init": 1.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 1.0,
+    "meta": {
+      "alt-sel": "15",
+      "midi": "20"
+    }
+  },
+  "42": {
+    "name": "fine-tune",
+    "init": 0.0,
+    "min": -100.0,
+    "max": 100.0,
+    "step": 1.0,
+    "meta": {
+      "fine-tune": "",
+      "midi": "42"
+    }
+  },
+  "35": {
+    "name": "glide",
+    "init": 0.001,
+    "min": 0.001,
+    "max": 0.99,
+    "step": 0.001,
+    "meta": {
+      "alt": "23",
+      "midi": "35"
+    }
+  },
+  "16": {
+    "name": "hp-lp-bp",
+    "init": 1.0,
+    "min": 0.0,
+    "max": 2.0,
+    "step": 1.0,
+    "meta": {
+      "midi": "16",
+      "sel": "13"
+    }
+  },
+  "17": {
+    "name": "key-track",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 1.0,
+    "meta": {
+      "alt-sel": "13",
+      "midi": "17"
+    }
+  },
+  "3": {
+    "name": "lfo-freq",
+    "init": 0.3,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.0001,
+    "meta": {
+      "midi": "3",
+      "mod": "12"
+    }
+  },
+  "19": {
+    "name": "lfo-range",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 1.0,
+    "meta": {
+      "alt-sel": "12",
+      "midi": "19"
+    }
+  },
+  "15": {
+    "name": "lfo-to-env",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 1.0,
+    "meta": {
+      "midi": "15",
+      "sel": "9"
+    }
+  },
+  "21": {
+    "name": "lfo-to-osc",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.001,
+    "meta": {
+      "midi": "21",
+      "mod": "10"
+    }
+  },
+  "24": {
+    "name": "lfo-to-pwm",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.001,
+    "meta": {
+      "midi": "24",
+      "mod": "6"
+    }
+  },
+  "22": {
+    "name": "lfo-to-vca",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.001,
+    "meta": {
+      "midi": "22",
+      "mod": "8"
+    }
+  },
+  "23": {
+    "name": "lfo-to-vcf",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.001,
+    "meta": {
+      "midi": "23",
+      "mod": "11"
+    }
+  },
+  "14": {
+    "name": "lfo-wavform",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 2.0,
+    "step": 1.0,
+    "meta": {
+      "midi": "14",
+      "sel": "7"
+    }
+  },
+  "18": {
+    "name": "noise-color",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 1.0,
+    "meta": {
+      "alt-sel": "7",
+      "midi": "18"
+    }
+  },
+  "34": {
+    "name": "noise-vol",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.001,
+    "meta": {
+      "alt": "5",
+      "midi": "34"
+    }
+  },
+  "31": {
+    "name": "osc-1-pw",
+    "init": 0.5,
+    "min": 0.1,
+    "max": 0.5,
+    "step": 0.001,
+    "meta": {
+      "alt": "0",
+      "midi": "31"
+    }
+  },
+  "32": {
+    "name": "osc-2-pw",
+    "init": 0.5,
+    "min": 0.1,
+    "max": 0.5,
+    "step": 0.001,
+    "meta": {
+      "alt": "3",
+      "midi": "32"
+    }
+  },
+  "11": {
+    "name": "osc1-oct",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 2.0,
+    "step": 1.0,
+    "meta": {
+      "midi": "11",
+      "sel": "1"
+    }
+  },
+  "4": {
+    "name": "osc1-vol",
+    "init": 0.5,
+    "min": 0.0,
+    "max": 0.5,
+    "step": 0.0001,
+    "meta": {
+      "midi": "4",
+      "mod": "4"
+    }
+  },
+  "10": {
+    "name": "osc1-wavform",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 2.0,
+    "step": 1.0,
+    "meta": {
+      "midi": "10",
+      "sel": "0"
+    }
+  },
+  "12": {
+    "name": "osc2-oct",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 2.0,
+    "step": 1.0,
+    "meta": {
+      "midi": "12",
+      "sel": "2"
+    }
+  },
+  "5": {
+    "name": "osc2-vol",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 0.5,
+    "step": 0.0001,
+    "meta": {
+      "midi": "5",
+      "mod": "5"
+    }
+  },
+  "13": {
+    "name": "osc2-wavform",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 2.0,
+    "step": 1.0,
+    "meta": {
+      "midi": "13",
+      "sel": "3"
+    }
+  },
+  "40": {
+    "name": "pbend-dn",
+    "init": 2.0,
+    "min": 1.0,
+    "max": 12.0,
+    "step": 1.0,
+    "meta": {
+      "asb": "11",
+      "midi": "40"
+    }
+  },
+  "39": {
+    "name": "pbend-up",
+    "init": 2.0,
+    "min": 1.0,
+    "max": 12.0,
+    "step": 1.0,
+    "meta": {
+      "asb": "10",
+      "midi": "39"
+    }
+  },
+  "6": {
+    "name": "release",
+    "init": 0.001,
+    "min": 0.001,
+    "max": 1.0,
+    "step": 0.0001,
+    "meta": {
+      "midi": "6",
+      "mod": "25"
+    }
+  },
+  "7": {
+    "name": "resonance",
+    "init": 0.001,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.0001,
+    "meta": {
+      "midi": "7",
+      "mod": "17"
+    }
+  },
+  "30": {
+    "name": "sustain",
+    "init": 1.0,
+    "min": 0.001,
+    "max": 1.0,
+    "step": 0.001,
+    "meta": {
+      "midi": "30",
+      "mod": "21"
+    }
+  },
+  "43": {
+    "name": "transpose",
+    "init": 0.0,
+    "min": -127.0,
+    "max": 127.0,
+    "step": 1.0,
+    "meta": {
+      "midi": "43",
+      "transpose": ""
+    }
+  },
+  "9": {
+    "name": "volume",
+    "init": 1.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.001,
+    "meta": {
+      "midi": "9",
+      "mod": "23"
+    }
+  },
+  "33": {
+    "name": "xor-vol",
+    "init": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.001,
+    "meta": {
+      "alt": "4",
+      "midi": "33"
+    }
+  }
+}
